@@ -1,0 +1,30 @@
+:root { --bg:#f3f6f8; --card:#fff; --ink:#14283d; --muted:#586a7c; --line:#d5dee6; --accent:#0b6e69; color-scheme:light; }
+:root[data-theme="dark"] { --bg:#0f1c29; --card:#172838; --ink:#e7eef4; --muted:#9fb2c3; --line:#2b4054; --accent:#4cc2b6; color-scheme:dark; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 'IBM Plex Sans', system-ui, sans-serif; }
+main { max-width:1100px; margin:auto; padding:1.25rem; }
+header, .tools, nav { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; }
+header h1 { margin-right:auto; }
+input, select, button, .button { font:inherit; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:6px; padding:.45rem .75rem; text-decoration:none; }
+button, .button { cursor:pointer; }
+button:disabled { opacity:.45; cursor:default; }
+.primary { background:var(--accent); border-color:var(--accent); color:var(--card); font-weight:500; }
+:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+#stats { display:flex; flex-wrap:wrap; gap:1rem 3rem; }
+dt, small { color:var(--muted); }
+dd { margin:0; font-size:1.8rem; font-weight:700; }
+#band { display:flex; flex-wrap:wrap; gap:3px; margin-bottom:1.25rem; }
+#band button { flex-basis:9rem; border-radius:0; border-width:0 0 5px; border-bottom-color:var(--accent); text-align:left; }
+#band button[aria-pressed="true"] { background:var(--accent); color:var(--card); }
+#search { flex:1 1 14rem; }
+.scroll { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:8px; margin-bottom:1rem; }
+table { width:100%; border-collapse:collapse; min-width:720px; }
+th, td { text-align:left; padding:.7rem .9rem; border-bottom:1px solid var(--line); }
+td small { display:block; }
+.panel, dialog { width:min(26rem, 92vw); background:var(--card); color:var(--ink); border:1px solid var(--line); border-radius:10px; padding:1.5rem; }
+.panel { margin:12vh auto; }
+label { display:block; margin-bottom:.75rem; }
+label input, label select { display:block; width:100%; }
+.error { color:#d64545; }
+dialog::backdrop { background:#0008; }
